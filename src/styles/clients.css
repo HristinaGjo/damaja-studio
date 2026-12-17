@@ -1,8 +1,10 @@
+/* Same 3-column layout as About and Workshops:
+   label in the left third, logos in the right two-thirds */
 .clients-wrapper{
-    padding:4em 1.5em;
-    display: flex;
-    flex-direction: column;
-    gap: 4em;
+    padding: 3em 1.5em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
     background: var(--color-change-bg);
 }
 
@@ -21,71 +23,42 @@
     color:white;
 }
 
-.logo-ctn{
+/* Even logo grid: 6 per row on desktop, 3 on mobile, last row centred */
+.logo-grid{
     display: flex;
-    flex-direction: column;
-    gap: 4em;
+    flex-direction: row;   /* overrides the site-wide ul rule */
+    flex-wrap: wrap;
+    column-gap: 0;
+    grid-column: span 2;
+    justify-content: flex-start;
+    row-gap: 2em;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.first-row {
-    display: grid;
-    grid-template-columns: repeat(6,1fr);
-}
-
-.second-row{
-    display: grid;
-    grid-template-columns: repeat(5,1fr);
-}
-
-.second-row,
-.first-row {
-    align-items: center; /* Centers items vertically */
-    justify-items: center; /* Centers items horizontally */
-}
-
-.first-row img{
+.logo-cell{
+    flex: 0 0 25%;
+    height: 56px;
     display: flex;
-    margin-left: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1em;
 }
 
-.second-row img{
-    display: flex;
-    margin-left: 0;
-}
-
-.logo-img{
-    width: 10vw;
-    height: auto;
+.clients-wrapper .logo-img{
+    width: auto;
+    height: calc(var(--h) * 0.72);
+    max-width: 100%;
+    object-fit: contain;
     filter: brightness(0) invert(1);
 }
 
-.first-row :nth-child(1){
-    width: 6vw;
-}
-
-.first-row :nth-child(4){
-    width: 7vw;
-}
-
-.first-row :nth-child(5){
-    width: 4.5vw;
+.clients-wrapper .logo-rotate{
     transform: rotate(90deg);
-    margin-top: auto;
 }
 
-.first-row :nth-child(6){
-    width: 8vw;
-}
-
-
-.second-row :nth-child(3){
-    width: 15vw;
-}
-
-.second-row :nth-child(4){
-    width: 8vw;
-}
-
+/* Global image rule that other sections of the site rely on — keep */
 img{
     width: 100%;
     height: 100%;
@@ -93,119 +66,25 @@ img{
     object-position: center;
 }
 
-.clients-wrapper-mobile{
-    display: none;
-}
-
 @media (max-width:768px) {
-
     .clients-wrapper{
-        display: none;
-    }
-
-    .clients-title-mobile{
-        display: flex;
-        justify-content: start;
-        align-items: center;
-    }
-
-
-    .clients-title-mobile p{
-        font-size: 20px;
-        font-weight: 500;
-        line-height: 1.25;
-        letter-spacing: -0.05em;
-        color:white;
-    }
-
-    .clients-wrapper-mobile{
-        padding:3em 1.5em;
         display: flex;
         flex-direction: column;
-        gap: 3em;
-        background: var(--color-change-bg);
+        padding: 3em 1.5em;
+        gap: 2em;
     }
 
-    .logo-ctn-mobile{
-        display: flex;
-        flex-direction: column;
-        gap: 3em;
+    .logo-grid{
+        row-gap: 1em;
     }
 
-    .first-row-mobile,
-    .second-row-mobile,
-    .third-row-mobile {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
-    
-    .fourth-row-mobile{
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
+    .logo-cell{
+        flex-basis: calc(100% / 3);
+        height: 52px;
+        padding: 0 0.5em;
     }
 
-    .logo-img-m{
-        width: 15vw;
-        height: auto;
-        filter: brightness(0) invert(1);
-        display: flex;
-        justify-content: center;
-        align-items: center;
+    .clients-wrapper .logo-img{
+        height: calc(var(--h) * 0.6);
     }
-
-    img{
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center;
-    }
-
-    .first-row-mobile :nth-child(1){
-        width: 14vw;
-    }
-
-    .first-row-mobile :nth-child(2){
-        width: 25vw;
-    }
-
-    .first-row-mobile :nth-child(3){
-        transform: rotate(90deg);
-        width: 10vw;
-    }
-
-    .second-row-mobile :nth-child(1) {
-        width: 42vw;
-    }
-
-    .second-row-mobile :nth-child(2) {
-        width: 20vw;
-    }
-
-    .third-row-mobile :nth-child(1){
-        width: 20vw;
-    }
-
-    .third-row-mobile :nth-child(2){
-        width: 20vw;
-    }
-
-    .third-row-mobile :nth-child(3){
-        width: 31vw;
-    }
-
-    .fourth-row-mobile :nth-child(1){
-        width: 20vw;
-    }
-    .fourth-row-mobile :nth-child(2){
-        width: 24vw;
-    }
-    .fourth-row-mobile :nth-child(3){
-        width: 18vw;
-    }
-
-
 }

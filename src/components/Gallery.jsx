@@ -27,29 +27,6 @@ const rows = [
             { src: "/assets/adidas04.webp", alt: "Image not available" },
         ],
     },
-    {
-        title: "03 HOOPS, PERSONAL WORK",
-        images: [
-            { src: "/assets/hoops01.webp", alt: "Image not available" },
-            { src: "/assets/hoops03.webp", alt: "Image not available" },
-            { src: "/assets/hoops04.webp", alt: "Image not available" },
-            { src: "/assets/hoops07.webp", alt: "Image not available" },
-            { src: "/assets/hoops06.webp", alt: "Image not available" },
-            { src: "/assets/hoops05.webp", alt: "Image not available" },
-            { src: "/assets/hoops02.webp", alt: "Image not available" },
-        ],
-    },
-    {
-        title: "04 FLORA & FAUNA, PRIVATE RESIDENCE, BERLIN",
-        images: [
-            { src: "/assets/flora05.webp", alt: "Image not available" },
-            { src: "/assets/flora01.webp", alt: "Image not available" },
-            { src: "/assets/flora04.webp", alt: "Image not available" },
-            { src: "/assets/flora03.webp", alt: "Image not available" },
-            { src: "/assets/flora02.webp", alt: "Image not available" },
-            { src: "/assets/flora06.webp", alt: "Image not available" },
-        ],
-    },
 ];
 
 // Flatten all images into a single array for easy access by index
@@ -71,8 +48,6 @@ const Gallery = ({ setIsHovered }) => {
             "/assets/wa02-3.webp", 
             "/assets/wa02-4.webp", 
             "/assets/adidas03.webp", // Image from second row
-            "/assets/hoops01.webp", // Image from third row
-            "/assets/flora05.webp", // Image from fourth row
         ];
 
         preloadImages.forEach((src) => {

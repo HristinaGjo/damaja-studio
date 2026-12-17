@@ -1,6 +1,7 @@
 import React, {useEffect} from "react";
 import "../styles/about.css"
-import damajaStudio from "../assets/damajaStudio.webp"
+import aboutStudio from "../assets/about-studio.webp"
+import aboutWorkshop from "../assets/about-workshop.webp"
 import studio01 from "../assets/studio-01.webp"
 import studio02 from "../assets/studio-02.webp"
 
@@ -14,7 +15,6 @@ const About = () => {
     // Preload critical images on initial load
     useEffect(() => {
         const preloadImages = [
-            damajaStudio, // Use the imported image variable
         ];
 
         preloadImages.forEach((src) => {
@@ -49,12 +49,11 @@ const About = () => {
                 <div className="about-right-ctn">
                 <div className="text-ctn">
                     <p>
-                    Stefanija Pejchinovska, who works behind the name Damaja, 
-                    is a Berlin-based embroidery artist. 
-                    With a diploma in architecture and inherited passion for textile arts, 
-                    she has devoted her life to hand embroidery.
-                    Her work explores current social and cultural topics, 
-                    through a blend of traditional craftsmanship with modern aesthetics and conscientious attention to detail. 
+                    Stefanija Pejchinovska, who works behind the name Damaja,
+                    is a Berlin-based designer and hand embroidery artist.
+                    With a diploma in architecture and inherited passion for textile arts,
+                    her work explores current social and cultural topics,
+                    through a blend of traditional craftsmanship with modern aesthetics and conscientious attention to detail.
                     </p>
                     </div>
           
@@ -75,9 +74,16 @@ const About = () => {
                                 <LazyLoadImage src={studio02} />
                             </div>*/}
 
-                            <div className="damaja-img">
-                                <LazyLoadImage src={damajaStudio} />
+                            {/* Artist photos hidden for now — remove this comment wrapper to bring them back
+                            <div className="about-photos">
+                                <div className="about-photo about-photo-landscape">
+                                    <LazyLoadImage src={aboutStudio} alt="Stefanija Pejchinovska embroidering at her studio table" />
+                                </div>
+                                <div className="about-photo about-photo-portrait">
+                                    <LazyLoadImage src={aboutWorkshop} alt="Stefanija Pejchinovska working on a large textile piece" />
+                                </div>
                             </div>
+                            */}
                         </div>
                      
                     
