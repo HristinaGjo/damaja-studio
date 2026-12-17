@@ -82,6 +82,14 @@ a{
 .about-photo-landscape { flex-grow: 1.3333; }  /* 4:3 */
 .about-photo-portrait  { flex-grow: 0.75; }    /* 3:4 */
 
+.about-photos--single {
+    grid-column: 3;     /* one photo: right third, like the original layout */
+}
+
+.about-photos--single .about-photo {
+    flex-grow: 1;
+}
+
 .about-photo img {
     display: block;
     width: 100%;
