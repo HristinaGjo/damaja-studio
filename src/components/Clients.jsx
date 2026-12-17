@@ -2,85 +2,56 @@ import React from "react";
 import "../styles/clients.css"
 
 import adidas from "../assets/adidas-logo.svg"
-import vice from "../assets/vice-logo.webp"
-
-import circular from "../assets/circular-berlin-logo.webp"
-import dawn from "../assets/dawn-denim-logo.webp"
-
-import ivy from "../assets/ivy-oak-logo.webp"
-import olivia from "../assets/olivia-logo.webp"
-
-import peek from "../assets/peek-logo.webp"
-import tommy from "../assets/tommy-logo.webp"
-
-import vee from "../assets/vee-logo.webp"
 import iD from "../assets/id.svg"
-
 import sessun from "../assets/sessun-logo.svg"
+import vice from "../assets/logos/vice.webp"
+import circular from "../assets/logos/circular-berlin.webp"
+import dawn from "../assets/logos/dawn-denim.webp"
+import ivy from "../assets/logos/ivy-oak.webp"
+import olivia from "../assets/logos/olivia.webp"
+import peek from "../assets/logos/peek.webp"
+import tommy from "../assets/logos/tommy.webp"
+import vee from "../assets/logos/vee.webp"
 
-
+// One list for desktop and mobile. To add a brand: import its logo
+// (SVG or transparent PNG/WebP, trimmed to the edges) and add a line.
+// `h` is the logo height in px, tuned by eye so all logos look equally
+// heavy — wide logos get a smaller height, compact ones a larger one.
+const logos = [
+    { src: adidas,   name: "adidas",                h: 74 },
+    { src: ivy,      name: "Ivy Oak",               h: 24 },
+    { src: circular, name: "Circular Berlin",       h: 38 },
+    { src: dawn,     name: "DAWN Denim",            h: 34 },
+    { src: iD,       name: "i-D",                   h: 52, rotate: true },
+    { src: sessun,   name: "Sessùn",                h: 30 },
+    { src: peek,     name: "Peek & Cloppenburg",    h: 25 },
+    { src: olivia,   name: "Olivia Steele",         h: 21 },
+    { src: tommy,    name: "Tommy Hilfiger",        h: 17 },
+    { src: vice,     name: "VICE",                  h: 34 },
+    { src: vee,      name: "VeeCollective Berlin",  h: 36 },
+];
 
 const Clients = () => {
-    return ( 
-        <>
-        <div className="clients-wrapper">
-           <div className="clients-title">
-                <p>COLLABORATIONS</p>
-            </div> 
-            <div className="logo-ctn">
-                <div className="first-row">
-                    <img className="logo-img" src={adidas} />
-                    <img className="logo-img" src={ivy} />
-                    <img className="logo-img" src={circular} />
-                    <img className="logo-img" src={dawn} />
-                    <img className="logo-img" src={iD} />
-                    <img className="logo-img" src={sessun} />
-                   
-                </div>
-                <div className="second-row">
-                    <img className="logo-img" src={peek} />
-                    <img className="logo-img" src={olivia} />
-                    <img className="logo-img" src={tommy} />
-                    <img className="logo-img" src={vice} />
-                    <img className="logo-img" src={vee} />
-                </div>
+    return (
+        <section className="clients-wrapper" aria-labelledby="collaborations-title">
+            <div className="clients-title">
+                <p id="collaborations-title">COLLABORATIONS</p>
             </div>
-        </div>
-
-        <div className="clients-wrapper-mobile">
-           <div className="clients-title-mobile">
-                <p>COLLABORATIONS</p>
-            </div> 
-            <div className="logo-ctn-mobile">
-                <div className="first-row-mobile">
-                    <img className="logo-img-m" src={adidas} />
-                    <img className="logo-img-m" src={circular} />
-                    <img className="logo-img-m" src={iD} />
-                </div>
-                <div className="second-row-mobile">
-
-                    <img className="logo-img-m" src={tommy} />
-                    
-                    <img className="logo-img-m" src={vice} />
-                </div>
-
-                <div className="third-row-mobile">
-                    <img className="logo-img-m" src={sessun} />
-                    <img className="logo-img-m" src={ivy} />
-                    <img className="logo-img-m" src={peek} />
-                </div>
-
-                <div className="fourth-row-mobile">
-                    <img className="logo-img-m" src={olivia} />
-                    <img className="logo-img-m" src={vee} />
-         
-                    <img className="logo-img-m" src={dawn} />
-                </div>
-
-            </div>
-        </div>
-        </>
-     );
+            <ul className="logo-grid">
+                {logos.map((logo) => (
+                    <li className="logo-cell" key={logo.name}>
+                        <img
+                            className={`logo-img${logo.rotate ? " logo-rotate" : ""}`}
+                            src={logo.src}
+                            alt={logo.name}
+                            style={{ "--h": `${logo.h}px` }}
+                            loading="lazy"
+                        />
+                    </li>
+                ))}
+            </ul>
+        </section>
+    );
 }
- 
+
 export default Clients;
