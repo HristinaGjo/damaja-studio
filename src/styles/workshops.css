@@ -60,6 +60,18 @@ video {
     height: 100%;
 }
 
+/* Photo row inside Past events, sized like the videos (9:16) */
+.past-events-imgs {
+    margin: 0 0 2em;
+}
+
+.past-events-imgs img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+}
+
 /* for workshops and about section */
 .contact-section {
     display: flex;

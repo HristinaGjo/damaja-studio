@@ -9,6 +9,10 @@ import workshopVideo02 from "../assets/video-2.mp4"
 import workshopVideo03 from "../assets/video-3.mp4"
 
 
+import caretakers01 from "../assets/caretakers-01.webp"
+import caretakers02 from "../assets/caretakers-02.webp"
+import caretakers03 from "../assets/caretakers-03.webp"
+
 import img01 from "../assets/img01.webp"
 import img03 from "../assets/img03.webp"
 import img02 from "../assets/img02.webp"
@@ -114,6 +118,13 @@ const Workshops = () => {
                                 <li>Gant @ BMW Munich Tennis Open, 2 weeks of live hand embroidery customisation, 2026</li>
                                 <li>Heba Yamin @ King Abdulaziz Center for World Culture in Dhahran, central hand embroidered piece on her commission for the 7th Inthra Art Prize, 2026</li>
                             </ul>
+
+                            {/* Same 3-column row and 9:16 size as the videos above */}
+                            <div className="video-ctn past-events-imgs">
+                                <LazyLoadImage src={caretakers01} alt="CARETAKERS reworked textiles workshop table set up at Maj van der Linden" />
+                                <LazyLoadImage src={caretakers02} alt="Participants embroidering at the CARETAKERS workshop, Maj van der Linden" />
+                                <LazyLoadImage src={caretakers03} alt="Participants working on hand embroidery at the CARETAKERS workshop" />
+                            </div>
 
                             <div><p>Past events 2025</p></div>
                             <ul className="offer-list">
