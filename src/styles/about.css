@@ -39,6 +39,10 @@ a{
     gap: 2em;
 }
 
+ .info-ctn:empty{
+    display: none;
+}
+
  .info-ctn{
     display: grid;
     grid-template-columns: repeat(3,1fr);

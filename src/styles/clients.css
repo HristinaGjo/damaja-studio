@@ -1,8 +1,10 @@
+/* Same 3-column layout as About and Workshops:
+   label in the left third, logos in the right two-thirds */
 .clients-wrapper{
-    padding:4em 1.5em;
-    display: flex;
-    flex-direction: column;
-    gap: 4em;
+    padding: 3em 1.5em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
     background: var(--color-change-bg);
 }
 
@@ -27,16 +29,17 @@
     flex-direction: row;   /* overrides the site-wide ul rule */
     flex-wrap: wrap;
     column-gap: 0;
-    justify-content: center;
-    row-gap: 4em;
+    grid-column: span 2;
+    justify-content: flex-start;
+    row-gap: 2em;
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
 .logo-cell{
-    flex: 0 0 calc(100% / 6);
-    height: 90px;
+    flex: 0 0 25%;
+    height: 56px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -45,7 +48,7 @@
 
 .clients-wrapper .logo-img{
     width: auto;
-    height: var(--h);
+    height: calc(var(--h) * 0.72);
     max-width: 100%;
     object-fit: contain;
     filter: brightness(0) invert(1);
@@ -65,21 +68,23 @@ img{
 
 @media (max-width:768px) {
     .clients-wrapper{
+        display: flex;
+        flex-direction: column;
         padding: 3em 1.5em;
-        gap: 2.5em;
+        gap: 2em;
     }
 
     .logo-grid{
-        row-gap: 2.5em;
+        row-gap: 1em;
     }
 
     .logo-cell{
         flex-basis: calc(100% / 3);
-        height: 64px;
+        height: 52px;
         padding: 0 0.5em;
     }
 
     .clients-wrapper .logo-img{
-        height: calc(var(--h) * 0.7);
+        height: calc(var(--h) * 0.6);
     }
 }
