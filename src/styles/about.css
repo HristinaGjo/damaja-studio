@@ -65,6 +65,29 @@ a{
     height: 100%;
 }
 
+/* Two artist photos side by side, same height, nothing cropped.
+   flex-grow = each photo's width/height ratio, so heights match. */
+.about-photos {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 2em;
+    align-items: flex-start;
+}
+
+.about-photo {
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.about-photo-landscape { flex-grow: 1.3333; }  /* 4:3 */
+.about-photo-portrait  { flex-grow: 0.75; }    /* 3:4 */
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .damaja-img-02{
     grid-column: span 3;
 }
@@ -104,6 +127,16 @@ a{
         display: grid;
         grid-template-columns: repeat(2,1fr);
     }*/
+
+    .about-photos {
+        flex-direction: column;
+        gap: 1.5em;
+    }
+
+    .about-photo {
+        flex: none;
+        width: 100%;
+    }
 
     .damaja-img {
         grid-column: 2 span 2;

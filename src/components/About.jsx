@@ -1,6 +1,7 @@
 import React, {useEffect} from "react";
 import "../styles/about.css"
-import damajaStudio from "../assets/damajaStudio.webp"
+import aboutStudio from "../assets/about-studio.webp"
+import aboutWorkshop from "../assets/about-workshop.webp"
 import studio01 from "../assets/studio-01.webp"
 import studio02 from "../assets/studio-02.webp"
 
@@ -14,7 +15,8 @@ const About = () => {
     // Preload critical images on initial load
     useEffect(() => {
         const preloadImages = [
-            damajaStudio, // Use the imported image variable
+            aboutStudio,
+            aboutWorkshop,
         ];
 
         preloadImages.forEach((src) => {
@@ -74,8 +76,13 @@ const About = () => {
                                 <LazyLoadImage src={studio02} />
                             </div>*/}
 
-                            <div className="damaja-img">
-                                <LazyLoadImage src={damajaStudio} />
+                            <div className="about-photos">
+                                <div className="about-photo about-photo-landscape">
+                                    <LazyLoadImage src={aboutStudio} alt="Stefanija Pejchinovska embroidering at her studio table" />
+                                </div>
+                                <div className="about-photo about-photo-portrait">
+                                    <LazyLoadImage src={aboutWorkshop} alt="Stefanija Pejchinovska working on a large textile piece" />
+                                </div>
                             </div>
                         </div>
                      
