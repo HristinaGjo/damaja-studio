@@ -15,8 +15,6 @@ const About = () => {
     // Preload critical images on initial load
     useEffect(() => {
         const preloadImages = [
-            aboutStudio,
-            aboutWorkshop,
         ];
 
         preloadImages.forEach((src) => {
@@ -76,16 +74,16 @@ const About = () => {
                                 <LazyLoadImage src={studio02} />
                             </div>*/}
 
-                            <div className="about-photos about-photos--single">
-                                {/* B&W studio photo hidden for now — remove the comment to bring it back
+                            {/* Artist photos hidden for now — remove this comment wrapper to bring them back
+                            <div className="about-photos">
                                 <div className="about-photo about-photo-landscape">
                                     <LazyLoadImage src={aboutStudio} alt="Stefanija Pejchinovska embroidering at her studio table" />
                                 </div>
-                                */}
                                 <div className="about-photo about-photo-portrait">
                                     <LazyLoadImage src={aboutWorkshop} alt="Stefanija Pejchinovska working on a large textile piece" />
                                 </div>
                             </div>
+                            */}
                         </div>
                      
                     
