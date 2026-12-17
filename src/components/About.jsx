@@ -50,7 +50,7 @@ const About = () => {
                 <div className="text-ctn">
                     <p>
                     Stefanija Pejchinovska, who works behind the name Damaja,
-                    is a Berlin-based designer and hand embroiderer artist.
+                    is a Berlin-based designer and hand embroidery artist.
                     With a diploma in architecture and inherited passion for textile arts,
                     her work explores current social and cultural topics,
                     through a blend of traditional craftsmanship with modern aesthetics and conscientious attention to detail.
