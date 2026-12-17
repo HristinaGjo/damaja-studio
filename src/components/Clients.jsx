@@ -12,6 +12,7 @@ import olivia from "../assets/logos/olivia.webp"
 import peek from "../assets/logos/peek.webp"
 import tommy from "../assets/logos/tommy.webp"
 import vee from "../assets/logos/vee.webp"
+import gant from "../assets/logos/gant.webp"
 
 // One list for desktop and mobile. To add a brand: import its logo
 // (SVG or transparent PNG/WebP, trimmed to the edges) and add a line.
@@ -29,6 +30,7 @@ const logos = [
     { src: tommy,    name: "Tommy Hilfiger",        h: 17 },
     { src: vice,     name: "VICE",                  h: 34 },
     { src: vee,      name: "VeeCollective Berlin",  h: 36 },
+    { src: gant,     name: "GANT",                  h: 22 },
 ];
 
 const Clients = () => {
