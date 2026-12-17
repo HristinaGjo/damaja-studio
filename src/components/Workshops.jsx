@@ -107,6 +107,14 @@ const Workshops = () => {
 
                     <div className="past-events">
                             {/*<p>Past events:</p>*/}
+                            <div><p>Past events 2026</p></div>
+                            <ul className="offer-list">
+                                <li>Cyprien Gaillard @ Osservatorio Fondazione Prada, hand embroideries for TUTTI ZITTI, 2026</li>
+                                <li>CARETAKERS @ Maj van der Linden, reworked textiles workshop, 2026</li>
+                                <li>Gant @ BMW Munich Tennis Open, 2 weeks of live hand embroidery customisation, 2026</li>
+                                <li>Heba Yamin @ King Abdulaziz Center for World Culture in Dhahran, central hand embroidered piece on her commission for the 7th Inthra Art Prize, 2026</li>
+                            </ul>
+
                             <div><p>Past events 2025</p></div>
                             <ul className="offer-list">
                                 <li>Cyprien Gaillard @ Art Basel, hand embroideries for Life in the Cracks, 2025</li>
