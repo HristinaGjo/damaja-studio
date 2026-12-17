@@ -1,78 +1,48 @@
+/* Slim notice strip at the bottom, in the site's own style */
 .cookie-banner {
-  background:#CDA7AC;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-  padding: 1em;
-  font-size: 14px;
-  text-align: center;
   position: fixed;
-  bottom:1em !important;
-  right: 1em;
+  left: 0;
+  right: 0;
+  bottom: 0;
   z-index: 9999;
-  width: 30vw;
-  height: 18vh;
-  border-radius: 1em;
-  font-family: var( --font-family-p);
-  /*border: 1px solid #9f6b72;*/
-    border: 1.5px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5em;
+  padding: 0.75em 1.5em;
+  background: #f2f2f2;
+  border-top: 1px solid black;
+  color: #141414;
+  font-family: var(--font-family-p);
+  font-size: 13px;
 }
 
 .cookie-text {
-  color: white;
-  margin-bottom: 1em;
+  margin: 0;
 }
 
-.cookie-accept,
-.cookie-reject {
-  border: none;
-  padding: 0.5em 1em;
-  margin: 0.25em;
+.cookie-ok {
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px solid #141414;
+  color: #141414;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 0.35em 1.4em;
   cursor: pointer;
-  font-size: 14px;
-  border-radius: 5px;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.cookie-accept {
-  background-color: white;
-  color: #CDA7AC;
+.cookie-ok:hover,
+.cookie-ok:focus-visible {
+  background: #141414;
+  color: #f2f2f2;
 }
 
-.cookie-reject {
-  background-color:transparent;
-  border: 1px solid white;
-  color: white;
-}
-
-/* 📱 Mobile optimization */
 @media (max-width: 600px) {
   .cookie-banner {
-    background: #CDA7AC;
+    padding: 0.75em 1em;
     font-size: 12px;
-    padding: 1em;
-    width:fit-content;
-    left: 1em;
-    right: 1em;
-    height:fit-content;
-  }
-
-  /* Wrap only buttons and reorder them */
-  .cookie-banner > button.cookie-reject {
-    order: 2; /* Show reject second */
-    width: 100%;
-    margin: 0.25em 0;
-  }
-
-  .cookie-banner > button.cookie-accept {
-    order: 1; /* Show accept first */
-    width: 100%;
-    margin: 0.25em 0;
-  }
-
-  /* Keep text at top */
-  .cookie-text {
-    order: 0;
+    gap: 1em;
   }
 }
