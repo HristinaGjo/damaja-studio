@@ -122,8 +122,8 @@ const Workshops = () => {
                             {/* Same 3-column row and 9:16 size as the videos above */}
                             <div className="video-ctn past-events-imgs">
                                 <LazyLoadImage src={caretakers01} alt="CARETAKERS reworked textiles workshop table set up at Maj van der Linden" />
-                                <LazyLoadImage src={caretakers02} alt="Participants embroidering at the CARETAKERS workshop, Maj van der Linden" />
                                 <LazyLoadImage src={caretakers03} alt="Participants working on hand embroidery at the CARETAKERS workshop" />
+                                <LazyLoadImage src={caretakers02} alt="Participants embroidering at the CARETAKERS workshop, Maj van der Linden" />
                             </div>
 
                             <div><p>Past events 2025</p></div>
