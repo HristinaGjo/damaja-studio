@@ -3,8 +3,6 @@ import LegalPage from "../components/LegalPage";
 
 const Impressum = () => (
     <LegalPage label="IMPRESSUM" docTitle="Impressum">
-        <h1>Impressum</h1>
-
         <p>D A M A J A</p>
         <p>by</p>
 

@@ -3,8 +3,6 @@ import LegalPage from "../components/LegalPage";
 
 const Privacy = () => (
     <LegalPage label="PRIVACY" docTitle="Datenschutzerklärung">
-        <h1>Datenschutzerklärung</h1>
-
         <h2>1) Einleitung und Kontaktdaten des Verantwortlichen</h2>
         <p>
             1.1 Wir freuen uns, dass Sie unsere Website besuchen, und bedanken uns für Ihr Interesse.

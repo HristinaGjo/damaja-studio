@@ -14,16 +14,16 @@ const LegalPage = ({ label, docTitle, children }) => {
     }, [docTitle]);
 
     return (
-        <>
+        <div className="legal-page">
             <main className="legal-ctn">
                 <div className="legal-left">
-                    <Link to="/" className="legal-back">&larr; back</Link>
-                    <p className="legal-label">{label}</p>
+                    <Link to="/" className="legal-back" aria-label="Back to home">&larr;</Link>
+                    <h1 className="legal-label">{label}</h1>
                 </div>
                 <div className="legal-body">{children}</div>
             </main>
             <Footer />
-        </>
+        </div>
     );
 };
 
