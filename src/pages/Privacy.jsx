@@ -71,28 +71,25 @@ const Privacy = () => (
 
         <h2>4) Cookies</h2>
         <p>
-            Um den Besuch unserer Website attraktiv zu gestalten und die Nutzung bestimmter Funktionen
-            zu ermöglichen, verwenden wir Cookies, also kleine Textdateien, die auf Ihrem Endgerät
-            abgelegt werden. Sofern sogenannte „Session-Cookies“ gesetzt werden, werden diese nach
-            Schließen des Browsers automatisch wieder gelöscht. Sofern persistente Cookies gesetzt
-            werden, verbleiben diese länger auf Ihrem Endgerät und ermöglichen das Speichern von
-            Seiteneinstellungen. Im letzteren Fall können Sie die Speicherdauer der Übersicht zu den
-            Cookie-Einstellungen Ihres Webbrowsers entnehmen.
+            Diese Website verwendet ausschließlich ein einziges, technisch notwendiges Cookie
+            („damajaConsent“). Es speichert lediglich, dass Sie den Cookie-Hinweis geschlossen haben,
+            damit dieser nicht bei jedem Besuch erneut angezeigt wird. Das Cookie enthält keine
+            personenbezogenen Daten und wird nach 12 Monaten automatisch gelöscht.
         </p>
         <p>
-            Sofern durch einzelne von uns eingesetzte Cookies auch personenbezogene Daten verarbeitet
-            werden, erfolgt die Verarbeitung gemäß Art. 6 Abs. 1 lit. b DSGVO entweder zur Durchführung
-            des Vertrages, gemäß Art. 6 Abs. 1 lit. a DSGVO im Falle einer erteilten Einwilligung oder
-            gemäß Art. 6 Abs. 1 lit. f DSGVO zur Wahrung unserer berechtigten Interessen an der
-            bestmöglichen Funktionalität der Website sowie einer kundenfreundlichen und effektiven
-            Ausgestaltung des Seitenbesuchs.
+            Es werden keine Analyse-, Tracking- oder Marketing-Cookies und keine Cookies von
+            Drittanbietern eingesetzt.
+        </p>
+        <p>
+            Rechtsgrundlage für dieses technisch notwendige Cookie ist § 25 Abs. 2 Nr. 2 TDDDG; eine
+            Einwilligung ist hierfür nicht erforderlich.
         </p>
         <p>
             Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies informiert
-            werden und einzeln über deren Annahme entscheiden oder die Annahme von Cookies für bestimmte
-            Fälle oder generell ausschließen können.
+            werden, Cookies nur im Einzelfall erlauben oder generell ausschließen. In diesem Fall wird
+            der Cookie-Hinweis bei jedem Besuch erneut angezeigt; die übrige Funktionalität der Website
+            bleibt erhalten.
         </p>
-        <p>Bitte beachten Sie, dass bei Nichtannahme von Cookies die Funktionalität unserer Website eingeschränkt sein kann.</p>
 
         <h2>5) Kontaktaufnahme</h2>
         <p>
