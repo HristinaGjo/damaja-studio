@@ -40,7 +40,7 @@ const Footer = () => {
 
         <div className="site-credits">
 
-          <p>&copy; 2024 Damaja Studio. All rights reserved.</p>
+          <p>&copy; 2024–{new Date().getFullYear()} Damaja Studio. All rights reserved.</p>
 
           <Link to="https://hristinagjorgieva.com/" target="_blank" rel="noreferrer">
           <div className="design-credits">
