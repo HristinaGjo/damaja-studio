@@ -38,9 +38,16 @@ const Footer = () => {
 
         </div>
 
+        <div className="footer-bottom">
+
+        <div className="legal-links">
+          <Link to="/impressum"><p>Impressum</p></Link>
+          <Link to="/privacy"><p>Privacy</p></Link>
+        </div>
+
         <div className="site-credits">
 
-          <p>&copy; 2024 Damaja Studio. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Damaja Studio. All rights reserved.</p>
 
           <Link to="https://hristinagjorgieva.com/" target="_blank" rel="noreferrer">
           <div className="design-credits">
@@ -49,6 +56,8 @@ const Footer = () => {
           </div>
           </Link>
           
+        </div>
+
         </div>
 
     </div>

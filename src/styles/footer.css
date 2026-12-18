@@ -28,6 +28,26 @@ a,p{
     gap: 0.3em;
 }
 
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;   /* links on the same row as the copyright line */
+    gap: 2em;
+}
+
+.legal-links{
+    display: flex;
+    gap: 1.5em;
+}
+
+.legal-links p{
+    font-size: 12px;
+}
+
+.legal-links a:hover p{
+    text-decoration: underline;
+}
+
 .site-credits{
     display: flex;
     flex-direction: column;
@@ -86,6 +106,12 @@ a,p{
 
     .site-credits p{
         font-size: 10px;
+    }
+
+    .footer-bottom{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5em;
     }
 
 }

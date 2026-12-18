@@ -1,5 +1,6 @@
 import React from "react";
 import CookieConsent from "react-cookie-consent";
+import { Link } from "react-router-dom";
 import "../styles/cookieBanner.css";
 
 // Informational notice only: the site sets no tracking, analytics or
@@ -15,7 +16,8 @@ const CookieBanner = () => {
       buttonClasses="cookie-ok"
       ariaAcceptLabel="Dismiss cookie notice"
     >
-      This site only uses essential cookies. No tracking.
+      This site only uses essential cookies. No tracking.{" "}
+      <Link to="/privacy" className="cookie-link">Privacy</Link>
     </CookieConsent>
   );
 };

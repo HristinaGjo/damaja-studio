@@ -1,11 +1,15 @@
 import React, { useState } from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 import Nav from "./components/Nav";
 import Home from "./pages/HomePage";
 import CookieBanner from "./components/CookieBanner";
+import Impressum from "./pages/Impressum";
+import Privacy from "./pages/Privacy";
 
 const App = () => {
     const [isHovered, setIsHovered] = useState(false);
+    const { pathname } = useLocation();
+    const isLegalPage = pathname === "/impressum" || pathname === "/privacy";
 
     // 1. Initialize state to store scroll functions
     const [scrollToAbout, setScrollToAbout] = useState(() => {});
@@ -16,13 +20,13 @@ const App = () => {
     return (
         <>
         <CookieBanner/>
-           <Nav 
+           {!isLegalPage && <Nav 
            isHovered={isHovered} 
            scrollToAbout={scrollToAbout}
            scrollToWorkshops={scrollToWorkshops}
            scrollToHome = {scrollToHome}
            scrollToContact = {scrollToContact}
-           />
+           />}
             <Routes>
             <Route
                     path="/"
@@ -36,6 +40,8 @@ const App = () => {
                         />
                     }
                 />
+                <Route path="/impressum" element={<Impressum />} />
+                <Route path="/privacy" element={<Privacy />} />
             </Routes>
         </>
     );

@@ -6,6 +6,7 @@ import Workshops from "../components/Workshops";
 import Clients from "../components/Clients";
 import Footer from "../components/Footer";
 import Nav from "../components/Nav";
+import { useLocation } from "react-router-dom";
 
 
 const HomePage = ({ setIsHovered, setScrollToAbout, setScrollToContact, setScrollToHome, setScrollToWorkshops }) => {
@@ -14,6 +15,18 @@ const HomePage = ({ setIsHovered, setScrollToAbout, setScrollToContact, setScrol
   const workshopsRef = useRef(null);
   const contactRef = useRef(null);
   const homeRef = useRef(null);
+  const location = useLocation();
+
+  // Coming from Impressum/Privacy via the nav: scroll to the requested section
+  useEffect(() => {
+    const target = location.state && location.state.scrollTo;
+    const refs = { home: homeRef, about: aboutRef, workshops: workshopsRef, contact: contactRef };
+    if (target && refs[target] && refs[target].current) {
+      setTimeout(() => refs[target].current.scrollIntoView({ behavior: "smooth" }), 100);
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [location]);
 
   useEffect (() => {
 
