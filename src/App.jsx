@@ -3,6 +3,8 @@ import { Routes, Route } from "react-router-dom";
 import Nav from "./components/Nav";
 import Home from "./pages/HomePage";
 import CookieBanner from "./components/CookieBanner";
+import Impressum from "./pages/Impressum";
+import Privacy from "./pages/Privacy";
 
 const App = () => {
     const [isHovered, setIsHovered] = useState(false);
@@ -36,6 +38,8 @@ const App = () => {
                         />
                     }
                 />
+                <Route path="/impressum" element={<Impressum />} />
+                <Route path="/privacy" element={<Privacy />} />
             </Routes>
         </>
     );

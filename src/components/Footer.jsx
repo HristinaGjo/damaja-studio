@@ -38,6 +38,13 @@ const Footer = () => {
 
         </div>
 
+        <div className="footer-bottom">
+
+        <div className="legal-links">
+          <Link to="/impressum"><p>Impressum</p></Link>
+          <Link to="/privacy"><p>Privacy</p></Link>
+        </div>
+
         <div className="site-credits">
 
           <p>&copy; 2024–{new Date().getFullYear()} Damaja Studio. All rights reserved.</p>
@@ -49,6 +56,8 @@ const Footer = () => {
           </div>
           </Link>
           
+        </div>
+
         </div>
 
     </div>

@@ -21,6 +21,11 @@
   margin: 0;
 }
 
+.cookie-link {
+  text-decoration: underline;
+  margin-left: 0.5em;
+}
+
 .cookie-ok {
   flex-shrink: 0;
   background: transparent;
