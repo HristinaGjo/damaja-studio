@@ -31,7 +31,7 @@ a,p{
 .footer-bottom{
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
+    align-items: flex-start;   /* links on the same row as the copyright line */
     gap: 2em;
 }
 
